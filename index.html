@@ -1,0 +1,2242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vitalia Salud · Guías de Productos FWP</title>
+<meta name="description" content="Guías completas de los suplementos FWP: E-BOOST, RENÖVA+ y 24BURN. Ingredientes, beneficios, modo de uso y precauciones explicados de forma simple.">
+<meta name="theme-color" content="#482253">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vitalia Salud">
+<meta property="og:title" content="Vitalia Salud · Guías de Productos FWP">
+<meta property="og:description" content="Guías completas de los suplementos FWP: E-BOOST, RENÖVA+ y 24BURN.">
+<meta property="og:url" content="https://balboathomas-cyber.github.io/">
+<link rel="canonical" href="https://balboathomas-cyber.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* =========================================================
+   VITALIA SALUD · FWP — Guías de Productos
+   Paleta derivada de la identidad de marca:
+   ciruela #482253 · verde #2E7A4B · naranja #DF7420 · carbón #23343A
+   ========================================================= */
+
+:root {
+  --cream: #FBF8F4;
+  --paper: #FFFFFF;
+  --ink: #23343A;
+  --body: #4B5C62;
+  --muted: #5E7076;
+  --line: #E9E1D7;
+  --line-soft: #F2ECE4;
+  --plum: #482253;
+  --plum-deep: #33163C;
+  --green: #2E7A4B;
+  --green-ink: #256B40;
+  --orange: #DF7420;
+  --amber-bg: #FDF5E7;
+  --amber-line: #EEDFC4;
+  --amber-text: #8A5A17;
+
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 1px 2px rgba(35, 52, 58, .06);
+  --shadow-md: 0 24px 50px -30px rgba(35, 52, 58, .35);
+  --header-h: 68px;
+}
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; }
+a { color: var(--plum); }
+
+:focus-visible {
+  outline: 2px solid var(--plum);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  z-index: 10000;
+  background: var(--plum);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 0 0 8px 8px;
+  font-size: 13px;
+  text-decoration: none;
+  transition: top .2s ease;
+}
+.skip-link:focus { top: 0; }
+
+/* ============================================================
+   HEADER / NAV
+============================================================ */
+#site-header {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  background: rgba(255, 255, 255, .94);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  height: var(--header-h);
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  margin-right: auto;
+  padding: 6px 0;
+}
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+.brand-type { display: flex; flex-direction: column; line-height: 1; }
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 27px;
+  font-weight: 700;
+  color: var(--plum);
+  letter-spacing: -0.01em;
+}
+.brand-tag {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: .34em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-top: 3px;
+}
+.brand-sep {
+  width: 1px;
+  height: 26px;
+  background: var(--line);
+  margin: 0 6px;
+}
+.brand-context {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.nav-tabs { display: flex; align-items: center; gap: 4px; }
+.nav-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 100px;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+  transition: color .2s ease, background .2s ease;
+}
+.nav-tab .tab-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--tab-accent, var(--plum));
+  opacity: .45;
+  flex-shrink: 0;
+  transition: opacity .2s ease, box-shadow .2s ease;
+}
+.nav-tab:hover { color: var(--ink); background: var(--cream); }
+.nav-tab.active { color: var(--ink); background: var(--cream); }
+.nav-tab.active .tab-dot { opacity: 1; box-shadow: 0 0 0 3px var(--tab-ring, rgba(72, 34, 83, .12)); }
+.nav-tab[data-product="eboost"] { --tab-accent: var(--orange); --tab-ring: rgba(223, 116, 32, .16); }
+.nav-tab[data-product="renova"] { --tab-accent: var(--plum); --tab-ring: rgba(72, 34, 83, .14); }
+.nav-tab[data-product="burn24"] { --tab-accent: var(--green); --tab-ring: rgba(46, 122, 75, .16); }
+
+/* ============================================================
+   PÁGINAS
+============================================================ */
+#page-home { display: none; }
+#page-home.active { display: block; }
+.product-page { display: none; }
+.product-page.active { display: block; }
+
+/* ============================================================
+   HOME
+============================================================ */
+#page-home {
+  padding: 96px 32px 112px;
+  background:
+    radial-gradient(900px 520px at 18% -10%, rgba(72, 34, 83, .07), transparent 65%),
+    radial-gradient(760px 460px at 88% 6%, rgba(223, 116, 32, .09), transparent 60%),
+    var(--cream);
+}
+.home-inner { max-width: 1180px; margin: 0 auto; }
+.home-eyebrow {
+  display: block;
+  text-align: center;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .32em;
+  text-transform: uppercase;
+  color: var(--green-ink);
+  margin-bottom: 22px;
+}
+#page-home .home-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(38px, 6vw, 66px);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  color: var(--plum);
+  text-align: center;
+  margin: 0 0 18px;
+}
+#page-home .home-subtitle {
+  font-size: 17px;
+  font-weight: 300;
+  color: var(--body);
+  text-align: center;
+  max-width: 520px;
+  margin: 0 auto 64px;
+  line-height: 1.6;
+}
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.home-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 28px 26px 34px;
+  box-shadow: var(--shadow-sm);
+  transition: transform .35s cubic-bezier(.2, .7, .3, 1), box-shadow .35s ease, border-color .35s ease;
+}
+.home-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--card-accent);
+}
+.home-card:focus-visible { outline-offset: 4px; }
+.home-card[data-target="eboost"] { --card-accent: var(--orange); --card-ink: #9C4A0B; --card-soft: #FDF1E7; --img-h: 500px; }
+.home-card[data-target="renova"] { --card-accent: var(--plum); --card-ink: var(--plum); --card-soft: #F6EFF7; --img-h: 235px; }
+.home-card[data-target="burn24"] { --card-accent: var(--green); --card-ink: #256B40; --card-soft: #EDF5EF; --img-h: 380px; }
+.home-card-media {
+  width: 100%;
+  height: 250px;
+  border-radius: var(--radius-sm);
+  background: radial-gradient(circle at 50% 45%, var(--card-soft), rgba(255, 255, 255, 0) 72%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 22px;
+}
+.home-card-media img {
+  height: var(--img-h, 400px);
+  width: auto;
+  max-width: none;
+  mix-blend-mode: multiply;
+  transition: transform .4s cubic-bezier(.2, .7, .3, 1);
+}
+.home-card:hover .home-card-media img { transform: scale(1.04); }
+.home-card h2 {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--card-ink);
+  margin: 0 0 10px;
+}
+.home-card p {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--body);
+  margin: 0;
+  max-width: 30ch;
+}
+.home-card-cta {
+  margin-top: 20px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--card-ink);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.home-card-cta::after {
+  content: '';
+  width: 18px;
+  height: 1px;
+  background: currentColor;
+  transition: width .3s ease;
+}
+.home-card:hover .home-card-cta::after { width: 30px; }
+
+/* ============================================================
+   PRODUCTO — TOKENS
+============================================================ */
+#page-eboost {
+  --bg: #FFFDFB;
+  --surface: #FFFFFF;
+  --surface2: #FDF6F0;
+  --accent: #DF7420;
+  --accent-dark: #B85A12;
+  --accent-soft: #FDF1E7;
+  --accent-line: #F3DAC6;
+  --accent-ink: #8F4409;
+  --text: #23343A;
+  --muted: #5E7076;
+  --border: #EDE4DA;
+  --photo-h: 1010px;
+}
+#page-renova {
+  --bg: #FFFCFF;
+  --surface: #FFFFFF;
+  --surface2: #FAF4FB;
+  --accent: #482253;
+  --accent-dark: #33163C;
+  --accent-soft: #F6EFF7;
+  --accent-line: #E6D5E9;
+  --accent-ink: #33163C;
+  --text: #23343A;
+  --muted: #5E7076;
+  --border: #EAE1EA;
+  --silver: #6F6478;
+  --photo-h: 470px;
+}
+#page-burn24 {
+  --bg: #FCFEFC;
+  --surface: #FFFFFF;
+  --surface2: #F3F8F4;
+  --accent: #2E7A4B;
+  --accent-dark: #215C38;
+  --accent-soft: #EDF5EF;
+  --accent-line: #D4E6D9;
+  --accent-ink: #1D5335;
+  --text: #23343A;
+  --muted: #5E7076;
+  --border: #E3EDE5;
+  --photo-h: 770px;
+}
+
+.product-page {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+.product-page *,
+.product-page *::before,
+.product-page *::after { box-sizing: border-box; }
+
+/* ============================================================
+   HERO
+============================================================ */
+.product-page .hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 56px;
+  min-height: min(760px, calc(100vh - var(--header-h)));
+  padding: 88px 48px 96px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  background:
+    radial-gradient(720px 520px at 88% 12%, var(--accent-soft), transparent 70%),
+    linear-gradient(180deg, var(--accent-soft) 0%, var(--bg) 62%);
+}
+.product-page .hero::before {
+  content: '';
+  position: absolute;
+  inset: auto auto -180px -160px;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent-soft) 0%, transparent 70%);
+  opacity: .9;
+  pointer-events: none;
+}
+.product-page .hero-content {
+  position: relative;
+  z-index: 2;
+  flex: 1 1 520px;
+  max-width: 560px;
+}
+.product-page .hero-tag {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--accent-dark);
+  background: var(--surface);
+  border: 1px solid var(--accent-line);
+  border-radius: 100px;
+  padding: 8px 16px;
+  margin-bottom: 30px;
+}
+.product-page .hero h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(46px, 7.4vw, 84px);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin: 0;
+  overflow-wrap: break-word;
+}
+.product-page .hero h1 span { color: var(--accent); }
+.product-page .hero-sub {
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.7;
+  color: var(--body);
+  max-width: 48ch;
+  margin: 26px 0 0;
+}
+.product-page .hero-sub strong { color: var(--text); font-weight: 500; }
+
+.product-page .hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 36px;
+  margin-top: 42px;
+  padding-top: 30px;
+  border-top: 1px solid var(--accent-line);
+}
+.product-page .hero-stat { display: flex; flex-direction: column; gap: 2px; }
+.product-page .hero-stat-val {
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--accent);
+}
+.product-page .hero-stat-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.product-page .hero-image {
+  position: relative;
+  z-index: 2;
+  flex: 1 1 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: min(520px, 58vh);
+  overflow: hidden;
+  mix-blend-mode: multiply;
+}
+.product-page .hero-image img {
+  height: var(--photo-h, 820px);
+  width: auto;
+  max-width: none;
+  max-height: none;
+}
+.product-page .hero-scroll {
+  position: absolute;
+  left: 48px;
+  bottom: 34px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.product-page .hero-scroll::before {
+  content: '';
+  width: 38px;
+  height: 1px;
+  background: currentColor;
+  opacity: .5;
+}
+
+/* ============================================================
+   SECCIONES
+============================================================ */
+.product-page section {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 88px 48px;
+  border-bottom: 1px solid var(--border);
+}
+.product-page .section-label {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  color: var(--accent-dark);
+  margin: 0 0 16px;
+}
+.product-page h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(30px, 4.2vw, 46px);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: var(--text);
+  margin: 0 0 22px;
+}
+.product-page h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 1.2;
+  color: var(--text);
+  margin: 0 0 10px;
+}
+.product-page .divider {
+  display: block;
+  width: 44px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--accent);
+  margin: 0 0 40px;
+}
+
+/* ============================================================
+   TARJETAS / GRILLAS
+============================================================ */
+.product-page .pillars,
+.product-page .ingredient-grid,
+.product-page .benefit-row,
+.product-page .tips-grid {
+  display: grid;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.product-page .pillars { grid-template-columns: repeat(3, 1fr); }
+.product-page .ingredient-grid { grid-template-columns: repeat(2, 1fr); }
+.product-page .benefit-row { grid-template-columns: repeat(3, 1fr); }
+.product-page .tips-grid { grid-template-columns: repeat(2, 1fr); }
+.product-page .benefit-row + .benefit-row { margin-top: 16px; }
+
+.product-page .pillar,
+.product-page .ingredient-card,
+.product-page .benefit-box,
+.product-page .tip-card {
+  background: var(--surface);
+  position: relative;
+  transition: background .25s ease;
+}
+.product-page .pillar:hover,
+.product-page .ingredient-card:hover,
+.product-page .benefit-box:hover,
+.product-page .tip-card:hover { background: var(--surface2); }
+
+.product-page .pillar { padding: 40px 32px 36px; overflow: hidden; display: flex; flex-direction: column; }
+.product-page .pillar .pill { margin-top: auto; align-self: flex-start; }
+.product-page .pillar > p:last-of-type { margin-bottom: 18px; }
+.product-page .pillar-num {
+  position: absolute;
+  top: 8px;
+  right: 20px;
+  font-family: var(--font-display);
+  font-size: 86px;
+  line-height: 1;
+  color: var(--accent-soft);
+  pointer-events: none;
+}
+.product-page .pillar-icon {
+  display: block;
+  font-size: 22px;
+  line-height: 1;
+  margin-bottom: 18px;
+}
+.product-page .pillar h3 { font-size: 25px; margin-bottom: 6px; }
+.product-page .pillar-role {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--accent-dark);
+  margin-bottom: 16px;
+}
+.product-page .pillar p { font-size: 14.5px; line-height: 1.7; color: var(--body); margin: 0; }
+.product-page .pillar p strong { color: var(--text); }
+
+.product-page .pill {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 5px 12px;
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
+}
+
+.product-page .ingredient-card { padding: 34px 32px; }
+.product-page .ing-label {
+  display: block;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--accent-dark);
+  margin-bottom: 10px;
+}
+.product-page .ingredient-card h3 {
+  font-family: var(--font-body);
+  font-size: 18.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.005em;
+  color: var(--text);
+  margin: 0 0 10px;
+}
+.product-page .ingredient-card p {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--body);
+  margin: 0;
+}
+.product-page .benefit-tag {
+  display: inline-block;
+  margin: 18px 0 8px;
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+}
+
+.product-page .benefit-box { padding: 38px 26px; text-align: center; }
+.product-page .benefit-box .big-num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 46px;
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+.product-page .benefit-box p { font-size: 13.5px; line-height: 1.65; color: var(--body); margin: 0; }
+.product-page .benefit-box p strong { color: var(--text); font-weight: 600; }
+
+.product-page .tip-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 18px;
+  align-items: start;
+  padding: 28px 30px;
+}
+.product-page .tip-icon { font-size: 20px; line-height: 1.4; }
+.product-page .tip-card h3 {
+  font-family: var(--font-body);
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--text);
+  margin: 0 0 6px;
+}
+.product-page .tip-card p { font-size: 14px; line-height: 1.7; color: var(--body); margin: 0; }
+.product-page .tip-card p strong { color: var(--text); }
+
+/* ============================================================
+   BLOQUES DE TEXTO
+============================================================ */
+.product-page .mode-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 36px 38px;
+  margin-bottom: 32px;
+  box-shadow: var(--shadow-sm);
+}
+.product-page .mode-box + .mode-box { margin-top: -8px; }
+.product-page .mode-box p { font-size: 15px; line-height: 1.75; color: var(--body); margin: 0 0 10px; }
+.product-page .mode-box p:last-child { margin-bottom: 0; }
+.product-page .mode-box p strong { color: var(--text); font-weight: 600; }
+
+.product-page .warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 16px 20px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--amber-line);
+  border-left: 3px solid #D9A13B;
+  background: var(--amber-bg);
+  color: var(--amber-text);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.product-page .warning strong { color: #6E4712; }
+
+.product-page .badge-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+  align-items: center;
+  padding: 22px 48px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+.product-page .badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--body);
+  white-space: nowrap;
+}
+.product-page .badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.product-page .desc-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 38px 40px;
+  box-shadow: var(--shadow-sm);
+}
+.product-page .desc-block p {
+  font-size: 16px;
+  line-height: 1.85;
+  color: var(--body);
+  margin: 0 0 18px;
+}
+.product-page .desc-block p:last-child { margin-bottom: 0; }
+.product-page .desc-block p strong { color: var(--text); font-weight: 600; }
+
+.product-page .protocol-list,
+.product-page .precaution-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+.product-page .protocol-item,
+.product-page .precaution-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+  align-items: start;
+  padding: 26px 30px;
+  background: var(--surface);
+  transition: background .2s ease;
+}
+.product-page .protocol-item:hover,
+.product-page .precaution-item:hover { background: var(--surface2); }
+.product-page .protocol-dot,
+.product-page .prec-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-top: 9px;
+  flex-shrink: 0;
+}
+.product-page .protocol-item p,
+.product-page .precaution-item p {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--body);
+  margin: 0;
+}
+.product-page .protocol-item p strong,
+.product-page .precaution-item p strong { color: var(--text); font-weight: 600; }
+
+/* ============================================================
+   TAGLINE
+============================================================ */
+.product-page .tagline {
+  position: relative;
+  padding: 104px 48px;
+  text-align: center;
+  background: var(--accent-soft);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+.product-page .tagline p {
+  position: relative;
+  z-index: 1;
+  max-width: 820px;
+  margin: 0 auto;
+  font-family: var(--font-display);
+  font-size: clamp(26px, 3.6vw, 42px);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--accent-dark);
+}
+.product-page .tagline p span { color: var(--accent); font-style: italic; }
+
+/* ============================================================
+   CAMBIO DE PRODUCTO
+============================================================ */
+.product-switch {
+  padding: 76px 48px 96px;
+  max-width: 1120px;
+  margin: 0 auto;
+  background: var(--bg);
+}
+.product-switch h2 {
+  font-family: var(--font-display);
+  font-size: 27px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--text);
+  letter-spacing: -0.01em;
+  margin: 0 0 12px;
+}
+.product-switch-intro {
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 32px;
+}
+.switch-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  justify-content: center;
+}
+.switch-card {
+  flex: 1 1 260px;
+  max-width: 320px;
+  padding: 26px 28px;
+  text-align: left;
+  text-decoration: none;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: transform .3s cubic-bezier(.2, .7, .3, 1), box-shadow .3s ease, border-color .3s ease;
+}
+.switch-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--switch-accent, var(--accent));
+  box-shadow: var(--shadow-md);
+}
+.switch-card[data-switch="eboost"] { --switch-accent: var(--orange); }
+.switch-card[data-switch="renova"] { --switch-accent: var(--plum); }
+.switch-card[data-switch="burn24"] { --switch-accent: var(--green); }
+.switch-card h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--switch-accent, var(--accent));
+  margin: 0 0 4px;
+}
+.switch-card p { font-size: 12.5px; line-height: 1.6; color: var(--muted); margin: 0; }
+
+/* ============================================================
+   FOOTER
+============================================================ */
+#site-footer {
+  background: var(--plum-deep);
+  color: #EFE4F1;
+  padding: 56px 32px 44px;
+}
+.footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.footer-brand { display: flex; align-items: center; gap: 14px; }
+.footer-brand .brand-name { color: #fff; }
+.footer-brand .brand-tag { color: #9FD3AF; }
+.footer-note {
+  max-width: 460px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: rgba(239, 228, 241, .72);
+  margin: 0;
+}
+.footer-links { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; }
+.footer-links a {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, .82);
+  text-decoration: none;
+}
+.footer-links a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.footer-legal {
+  max-width: 1120px;
+  margin: 36px auto 0;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, .14);
+  font-size: 11px;
+  letter-spacing: .04em;
+  color: rgba(239, 228, 241, .7);
+}
+
+/* ============================================================
+   ANIMACIONES
+============================================================ */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.js .reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.js .reveal.visible { opacity: 1; transform: translateY(0); }
+.js .product-page .hero-content > *,
+.js .product-page .hero-image { animation: none; }
+.product-page.active .hero-content > *,
+.product-page.active .hero-image { animation: fadeUp .7s ease both; }
+.product-page.active .hero-content > *:nth-child(2) { animation-delay: .06s; }
+.product-page.active .hero-content > *:nth-child(3) { animation-delay: .12s; }
+.product-page.active .hero-content > *:nth-child(4) { animation-delay: .18s; }
+.product-page.active .hero-image { animation-delay: .1s; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+  .js .reveal { opacity: 1; transform: none; }
+}
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+@media (max-width: 1080px) {
+  .nav-inner { padding: 0 24px; }
+  .brand-context { display: none; }
+  .brand-sep { display: none; }
+  .product-page .hero { padding: 64px 32px 72px; gap: 32px; }
+  .product-page section { padding: 72px 32px; }
+  .product-page .hero-scroll { left: 32px; }
+}
+
+@media (max-width: 860px) {
+  :root { --header-h: 60px; }
+  .nav-inner { padding: 0 18px; gap: 6px; }
+  .brand-name { font-size: 23px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .brand-tag { font-size: 7.5px; letter-spacing: .26em; }
+  .nav-tabs {
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-left: auto;
+    gap: 2px;
+  }
+  .nav-tabs::-webkit-scrollbar { display: none; }
+  .nav-tab { padding: 0 9px; font-size: 9.5px; letter-spacing: .07em; height: 34px; }
+  .nav-tab .tab-dot { width: 6px; height: 6px; }
+
+  .product-page .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 0;
+    padding: 48px 20px 56px;
+    gap: 0;
+  }
+  .product-page .hero-content { max-width: 100%; flex: none; }
+  .product-page .hero h1 { font-size: clamp(42px, 13vw, 68px); }
+  .product-page .hero-sub { font-size: 15.5px; margin-top: 20px; }
+  .product-page .hero-image { width: 100%; margin-top: 28px; flex: none; height: 310px; }
+  #page-eboost { --photo-h: 725px; }
+  #page-renova { --photo-h: 330px; }
+  #page-burn24 { --photo-h: 552px; }
+  .product-page .hero-scroll { display: none; }
+  .product-page .hero-stats { gap: 24px; margin-top: 30px; padding-top: 24px; }
+  .product-page .hero-stat-val { font-size: 27px; }
+
+  .product-page section { padding: 56px 20px; }
+  .product-page h2 { font-size: clamp(26px, 8vw, 34px); }
+  .product-page .divider { margin-bottom: 30px; }
+  .product-page .pillars,
+  .product-page .ingredient-grid,
+  .product-page .benefit-row,
+  .product-page .tips-grid { grid-template-columns: 1fr; border-radius: 12px; }
+  .product-page .pillar { padding: 30px 24px; }
+  .product-page .ingredient-card { padding: 26px 24px; }
+  .product-page .benefit-box { padding: 28px 22px; }
+  .product-page .benefit-box .big-num { font-size: 38px; }
+  .product-page .tip-card { padding: 22px 24px; }
+  .product-page .mode-box { padding: 26px 24px; }
+  .product-page .desc-block { padding: 26px 24px; }
+  .product-page .protocol-item,
+  .product-page .precaution-item { padding: 22px 24px; }
+  .product-page .badge-strip { padding: 18px 20px; gap: 12px 20px; }
+  .product-page .tagline { padding: 64px 24px; }
+  .product-switch { padding: 56px 20px 72px; }
+  .product-switch h4 { font-size: 23px; }
+  .switch-card { max-width: 100%; flex: 1 1 100%; }
+
+  #page-home { padding: 56px 20px 72px; }
+  #page-home .home-subtitle { font-size: 15px; margin-bottom: 40px; }
+  .home-cards { grid-template-columns: 1fr; gap: 16px; }
+  .home-card { padding: 24px 22px 28px; }
+  .home-card-media { height: 215px; }
+  .home-card-media img { height: calc(var(--img-h, 400px) * .88); }
+
+  #site-footer { padding: 44px 20px 36px; }
+  .footer-inner { flex-direction: column; gap: 26px; }
+}
+
+@media (max-width: 900px) and (orientation: landscape) {
+  .product-page .hero { min-height: auto; }
+  .product-page .hero-image { height: 250px; }
+  #page-eboost { --photo-h: 585px; }
+  #page-renova { --photo-h: 262px; }
+  #page-burn24 { --photo-h: 445px; }
+}
+
+@media (max-width: 600px) {
+  .nav-tab .tab-dot { display: none; }
+  .nav-tab { letter-spacing: .05em; }
+  .brand-name { font-size: 22px; }
+  .brand { gap: 10px; }
+}
+
+@media (max-width: 420px) {
+  .brand-context, .brand-sep { display: none; }
+  .brand-tag { display: none; }
+  .product-page .hero-tag { font-size: 9.5px; padding: 7px 13px; }
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<!-- ====== HEADER / NAV ====== -->
+<header id="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="#" data-home>
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="16" fill="#482253"/>
+        <path d="M18 19h6.6l7.4 21.2L39.4 19H46L34.9 47h-6L18 19Z" fill="#FBF8F4"/>
+        <circle cx="32" cy="52" r="2.6" fill="#2E7A4B"/>
+        <circle cx="43" cy="52" r="2.6" fill="#DF7420"/>
+      </svg>
+      <span class="brand-type">
+        <span class="brand-name">Vitalia</span>
+        <span class="brand-tag">Salud · Suplementos FWP</span>
+      </span>
+      <span class="brand-sep" aria-hidden="true"></span>
+      <span class="brand-context">Guías de Productos</span>
+    </a>
+    <nav class="nav-tabs" aria-label="Productos">
+      <a class="nav-tab" data-product="eboost" href="#eboost">
+        <span class="tab-dot"></span>E-BOOST
+      </a>
+      <a class="nav-tab" data-product="renova" href="#renova">
+        <span class="tab-dot"></span>RENÖVA+
+      </a>
+      <a class="nav-tab" data-product="burn24" href="#burn24">
+        <span class="tab-dot"></span>24BURN
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+
+<!-- ====================================================
+     HOME PAGE
+===================================================== -->
+<div id="page-home" class="product-page active">
+  <div class="home-inner">
+    <span class="home-eyebrow">Vitalia Salud · Suplementos FWP</span>
+    <h1 class="home-title">Bienvenido a FWP</h1>
+    <p class="home-subtitle">Selecciona un producto para ver su guía completa</p>
+    <div class="home-cards">
+      <a class="home-card" data-target="eboost" href="#eboost">
+        <span class="home-card-media">
+          <img src="assets/eboost.png" alt="Envase de E-BOOST" width="738" height="1600">
+        </span>
+        <h2>E-BOOST</h2>
+        <p>Energía, Concentración y Recuperación Total. Suplemento de Alto Rendimiento.</p>
+        <span class="home-card-cta">Ver guía</span>
+      </a>
+      <a class="home-card" data-target="renova" href="#renova">
+        <span class="home-card-media">
+          <img src="assets/renova.png" alt="Envase de RENÖVA+" width="545" height="806">
+        </span>
+        <h2>RENÖVA+</h2>
+        <p>Dosis Diaria de Juventud. Fórmula Antiedad de Alto Impacto con colágeno y vitaminas.</p>
+        <span class="home-card-cta">Ver guía</span>
+      </a>
+      <a class="home-card" data-target="burn24" href="#burn24">
+        <span class="home-card-media">
+          <img src="assets/burn24.png" alt="Envase de 24BURN" width="738" height="1600">
+        </span>
+        <h2>24BURN</h2>
+        <p>Reduce y Activa Todos los Días. Guía Completa de Ingredientes y Consumo.</p>
+        <span class="home-card-cta">Ver guía</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ====================================================
+     PÁGINA 1: E-BOOST
+===================================================== -->
+<div id="page-eboost" class="product-page">
+
+<div class="hero">
+  <div class="hero-content">
+    <span class="hero-tag">⚡ Suplemento de Alto Rendimiento</span>
+    <h1>E-<span>BOOST</span></h1>
+    <p class="hero-sub">
+      <strong>Energía, Concentración y Recuperación Total.</strong><br>
+      Estudiar a alto nivel es una demanda física y mental agotadora. E-Boost no es una bebida azucarada; es ciencia aplicada para que tu cuerpo y tu cerebro no se "apaguen" cuando más los necesitas.
+    </p>
+  </div>
+  <div class="hero-image">
+    <img src="assets/eboost.png" alt="Envase de E-BOOST" width="738" height="1600">
+  </div>
+  <div class="hero-scroll">Desplaza para descubrir</div>
+</div>
+
+<section class="reveal">
+  <span class="section-label">Tu sistema de energía</span>
+  <h2>¿Cómo hackeamos<br>tu fatiga?</h2>
+  <span class="divider"></span>
+  <div class="pillars">
+    <div class="pillar">
+      <span class="pillar-num">1</span>
+      <span class="pillar-icon">🔋</span>
+      <h3>LEUCINA</h3>
+      <span class="pillar-role">Tu "Batería Externa"</span>
+      <p>Muchos estudiantes no saben que menos músculo significa menos energía mental. El estrés de los certámenes y las malas noches consumen tu masa muscular, y ahí es cuando aparece la dependencia al café.</p>
+      <p style="margin-top:12px;">La Leucina protege tu músculo para que funcione como un generador de energía constante. Adiós a la sensación de "cuerpo pesado", los bostezos en clases tediosas y la neblina mental.</p>
+      <span class="pill">Contra el agotamiento</span>
+    </div>
+    <div class="pillar">
+      <span class="pillar-num">2</span>
+      <span class="pillar-icon">⛽</span>
+      <h3>ISOLEUCINA</h3>
+      <span class="pillar-role">Optimizador de Combustible</span>
+      <p>Tu cerebro vive de glucosa, pero si tus músculos no la procesan bien, tienes "picos y bajones" de sueño.</p>
+      <p style="margin-top:12px;">Hace que tus músculos capten mejor el azúcar en sangre. Es como si tu cuerpo aprendiera a usar mejor la bencina: gastas menos para hacer más. Energía estable durante jornadas extensas.</p>
+      <span class="pill">Glucosa optimizada</span>
+    </div>
+    <div class="pillar">
+      <span class="pillar-num">3</span>
+      <span class="pillar-icon">🛡</span>
+      <h3>VALINA</h3>
+      <span class="pillar-role">El "Portero" de tu Cerebro</span>
+      <p>Cuando estudias mucho, tu cerebro produce triptófano (serotonina) que te dice: <em>"¡Duérmete, ya basta!"</em>. Eso se llama Fatiga Central.</p>
+      <p style="margin-top:12px;">La Valina compite con el triptófano para entrar al cerebro. Mantienes las "luces encendidas" y la mente alerta por más tiempo, retrasando la señal de sueño.</p>
+      <span class="pill">Bloquea la fatiga mental</span>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Ingredientes activos</span>
+  <h2>Motor botánico<br>y funcional</h2>
+  <span class="divider"></span>
+  <div class="ingredient-grid">
+    <div class="ingredient-card">
+      <span class="ing-label">Enfoque sostenido</span>
+      <h3>Yerba Mate</h3>
+      <p>La yerba mate no es solo un estimulante; es un optimizador mental gracias a su mezcla de <strong style="color:var(--text)">cafeína, teobromina y antioxidantes</strong>.</p>
+      <span class="benefit-tag">En el estudio</span>
+      <p>Aumenta la velocidad de procesamiento de información y mejora la memoria de trabajo.</p>
+      <span class="benefit-tag">La diferencia</span>
+      <p>A diferencia del café, su liberación de energía es gradual. Esto evita el "jitteriness" y te permite mantener un <strong style="color:var(--text)">estado de alerta calma</strong> durante sesiones de lectura profunda.</p>
+      <span class="benefit-tag">Efecto físico</span>
+      <p>Combate la fatiga muscular que surge tras pasar muchas horas en la misma postura frente al computador.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Claridad intestino-cerebro</span>
+      <h3>Fibra de Bambú</h3>
+      <p>La ciencia ha demostrado que un sistema digestivo inflamado "nubla" la mente. La fibra de bambú es el regulador clave aquí.</p>
+      <span class="benefit-tag">En el estudio</span>
+      <p>Evita la <strong style="color:var(--text)">somnolencia post-prandial</strong>. Al ralentizar la absorción de azúcares, mantiene tu glucosa estable y la mente clara y sin "neblina mental".</p>
+      <span class="benefit-tag">La diferencia</span>
+      <p>Mejora la absorción de micronutrientes esenciales para las neuronas, asegurando que tu cerebro reciba el combustible que necesita sin gastar energía extra en una digestión pesada.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Energía de larga duración</span>
+      <h3>Algarrobo</h3>
+      <p>El algarrobo actúa como un <strong style="color:var(--text)">carbohidrato de liberación lenta</strong>, proporcionando un flujo constante de energía al sistema nervioso central.</p>
+      <span class="benefit-tag">En el estudio</span>
+      <p>Previene los "crashes" o bajones de azúcar que causan irritabilidad y falta de paciencia al resolver problemas complejos.</p>
+      <span class="benefit-tag">La diferencia</span>
+      <p>Sus antioxidantes protegen a las neuronas del estrés oxidativo que genera el <strong style="color:var(--text)">estrés académico</strong>. Es el soporte perfecto para evitar el agotamiento de mitad de jornada.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Foco + resistencia</span>
+      <h3>Té Negro + Guaraná</h3>
+      <p>Si sientes que el día no te alcanza o que el cerebro se te "nubla" después de un par de horas de lectura, esta combinación es tu mejor aliada.</p>
+      <span class="benefit-tag">Té Negro</span>
+      <p>No es solo energía; es <strong style="color:var(--text)">enfoque inteligente</strong>. Gracias a la L-teanina, te mantiene despierto pero tranquilo. Ideal si los exámenes te dan ansiedad.</p>
+      <span class="benefit-tag">Guaraná</span>
+      <p>Es como una batería de <strong style="color:var(--text)">larga duración</strong> para tu cerebro. A diferencia del café, libera la energía poco a poco. Te ayuda a pensar más rápido y a estar más motivado.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Micronutrientes</span>
+  <h2>La base<br>científica</h2>
+  <span class="divider"></span>
+  <div class="ingredient-grid">
+    <div class="ingredient-card">
+      <span class="ing-label">Máxima Agilidad Mental</span>
+      <h3>Complejo B</h3>
+      <p>Estas vitaminas son el combustible de tu cerebro.</p>
+      <span class="benefit-tag">Enfoque y Memoria</span>
+      <p>Las B6, B9 y B12 son críticas para crear neurotransmisores, los mensajeros químicos que te permiten conectar ideas rápidamente.</p>
+      <span class="benefit-tag">Adiós al "Burnout"</span>
+      <p>Al optimizar la energía celular, reducen esa sensación de pesadez mental tras horas de estudio intenso.</p>
+      <span class="benefit-tag">Energía Sostenida</span>
+      <p>La Biotina y el resto del grupo B transforman lo que comes en energía real para que tu cerebro no se "apague" a mitad de la tarde.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Estabilidad y Resistencia</span>
+      <h3>Minerales</h3>
+      <span class="benefit-tag">Magnesio — tu aliado contra la ansiedad</span>
+      <p>Relaja el sistema nervioso y mejora el sueño, asegurando que lo aprendido se consolide mientras descansas.</p>
+      <span class="benefit-tag">Hierro y Zinc</span>
+      <p>El hierro evita que te sientas agotado físicamente, mientras que el zinc mantiene tu función cognitiva aguda para resolver problemas complejos.</p>
+      <span class="benefit-tag">Yodo</span>
+      <p>Regula tu metabolismo para que mantengas un ritmo de estudio constante sin bajones de energía inesperados.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Protección y Recuperación</span>
+      <h3>Vitaminas A, C, D, E</h3>
+      <span class="benefit-tag">Escudo Inmunológico</span>
+      <p>No hay nada peor que enfermarse en semana de finales. La Vitamina C y D mantienen tus defensas altas.</p>
+      <span class="benefit-tag">Antioxidantes</span>
+      <p>Estudiar bajo presión genera estrés oxidativo; las vitaminas C y E protegen tus neuronas de este desgaste, manteniéndote "fresco" por más tiempo.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Pureza y Absorción</span>
+      <h3>Componentes Naturales</h3>
+      <span class="benefit-tag">Cúrcuma</span>
+      <p>Además de dar color, actúa como un antiinflamatorio suave que ayuda a tu bienestar general.</p>
+      <span class="benefit-tag">Stevia</span>
+      <p>Te da un sabor agradable sin el "choque" de azúcar que causaría sueño o falta de concentración después de consumirlo.</p>
+      <span class="benefit-tag">Ácido Cítrico</span>
+      <p>Asegura que tu cuerpo realmente absorba los minerales, para que nada de la fórmula se desperdicie.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Resultados</span>
+  <h2>Resumen de beneficios<br>para tu carrera</h2>
+  <span class="divider"></span>
+  <div class="benefit-row">
+    <div class="benefit-box">
+      <span class="big-num">40%</span>
+      <p><strong>Mayor Retención</strong><br>Un cerebro sin fatiga memoriza un 40% mejor.</p>
+    </div>
+    <div class="benefit-box">
+      <span class="big-num">↑</span>
+      <p><strong>Recuperación Rápida</strong><br>Te levantas con energía aunque hayas estudiado hasta tarde.</p>
+    </div>
+    <div class="benefit-box">
+      <span class="big-num">∞</span>
+      <p><strong>Foco Prolongado</strong><br>Terminas tus tareas en menos tiempo porque no te distraes por el cansancio.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Guía de uso personalizada</span>
+  <h2>Protocolo de<br>consumo</h2>
+  <span class="divider"></span>
+  <div class="mode-box">
+    <p><strong>Modo de consumo</strong></p>
+    <p>Disolver el contenido de 1 sachet (7 g) en un vaso con 200 ml de agua. Mezclar durante unos segundos hasta lograr una preparación homogénea. Consumir preferentemente en la mañana o antes de actividades que requieran mayor energía y concentración.</p>
+    <p style="margin-top:16px;"><strong>Toma este suplemento acompañado de alimentos</strong>, porque funciona mejor cuando tu cuerpo tiene proteínas y carbohidratos disponibles. Si no comes, tu cuerpo puede usar sus propias reservas de energía y eso aumenta el cansancio.</p>
+    <div class="warning">Aunque no sientas apetito, <strong>no debes saltarte comidas</strong>. Este producto contiene fibra, por lo que puede quitar un poco el hambre.</div>
+  </div>
+  <p class="section-label" style="margin-bottom:12px;">Para cada situación</p>
+  <div class="protocol-list">
+    <div class="protocol-item">
+      <div class="protocol-dot"></div>
+      <p><strong>En días de clases largas/tediosas:</strong> Disuelve una dosis en 500 ml de agua y bébelo a sorbos durante la clase. Mantendrá tu glucosa estable y evitará que "cabecees" de sueño.</p>
+    </div>
+    <div class="protocol-item">
+      <div class="protocol-dot"></div>
+      <p><strong>En maratones de estudio (Boches):</strong> Tómalo al iniciar tu bloque más fuerte. La Valina bloqueará la fatiga mental antes de que aparezca.</p>
+    </div>
+    <div class="protocol-item">
+      <div class="protocol-dot"></div>
+      <p><strong>Para evitar dolores de espalda y cuello:</strong> Los aminoácidos de E-Boost ayudan a la reparación muscular, reduciendo la sensación de cuerpo "molido" al día siguiente.</p>
+    </div>
+  </div>
+  <p style="font-size:14px;color:var(--muted);margin-top:16px;">💧 <strong style="color:var(--text)">Bebe suficiente agua durante el día</strong> para evitar deshidratación y facilitar la absorción de nutrientes.</p>
+</section>
+
+<div class="tagline reveal">
+  <p>E-Boost: porque tu carrera no solo<br>se gana con libros,<br><span>se gana con energía.</span></p>
+</div>
+
+<!-- Sección de cambio de producto -->
+<div class="product-switch reveal">
+  <h2>Conoce también nuestros otros productos</h2>
+  <div class="switch-grid">
+    <div class="switch-card" data-switch="renova">
+      <h3>RENÖVA+</h3>
+      <p>Dosis diaria de juventud · Colágeno + Vitaminas</p>
+    </div>
+    <div class="switch-card" data-switch="burn24">
+      <h3>24BURN</h3>
+      <p>Reduce y activa · Quemador metabólico</p>
+    </div>
+  </div>
+</div>
+
+</div><!-- /page-eboost -->
+
+
+<!-- ====================================================
+     PÁGINA 2: RENÖVA+
+===================================================== -->
+<div id="page-renova" class="product-page">
+
+<div class="hero">
+  <div class="hero-content">
+  <span class="hero-tag">✨ Fórmula Antiedad de Alto Impacto · FWP</span>
+  <h1>RENÖVA<span>+</span></h1>
+  <p class="hero-sub">
+    <strong>Dosis Diaria de Juventud.</strong><br>
+    Tu piel, tus articulaciones y tu cuerpo se van desgastando con el tiempo. RENÖVA+ está hecho para ayudarte a verte y sentirte mejor desde adentro, con colágeno y vitaminas que tu cuerpo realmente puede aprovechar.
+  </p>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <span class="hero-stat-val">11,4g</span>
+      <span class="hero-stat-label">Proteína por porción</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-val">0g</span>
+      <span class="hero-stat-label">Azúcar añadida</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-val">315g</span>
+      <span class="hero-stat-label">Neto por envase</span>
+    </div>
+  </div>
+  </div>
+  <div class="hero-image">
+    <img src="assets/renova.png" alt="Envase de RENÖVA+" width="545" height="806">
+  </div>
+  <div class="hero-scroll">Desplaza para descubrir</div>
+</div>
+
+<div class="badge-strip reveal">
+  <div class="badge"><span class="badge-dot"></span>Sin Azúcar</div>
+  <div class="badge"><span class="badge-dot"></span>Sin Gluten</div>
+  <div class="badge"><span class="badge-dot"></span>Sin Lactosa</div>
+  <div class="badge"><span class="badge-dot"></span>HACCP Certificado</div>
+  <div class="badge"><span class="badge-dot"></span>Sabor Berries</div>
+  <div class="badge"><span class="badge-dot"></span>Mg · Zn Incluidos</div>
+</div>
+
+<section class="reveal">
+  <span class="section-label">¿Qué es RENÖVA+?</span>
+  <h2>Un suplemento para<br>verte y sentirte mejor</h2>
+  <span class="divider"></span>
+  <div class="desc-block">
+    <p>RENÖVA+ es un suplemento en polvo a base de arándano, colágeno hidrolizado y fibra de avena, creado por <strong>FWP</strong>, pensado para ayudarte a cuidar tu piel, tus articulaciones y tu cuerpo en general. Su fórmula incluye colágeno junto a vitaminas y minerales que trabajan juntos para que notes resultados reales: piel más firme, menos dolores al moverte y mejor bienestar día a día.</p>
+    <p>Lo que lo hace especial es que <strong>no tiene azúcar, gluten ni lactosa</strong>, y se endulza con stevia, una planta natural. Cada porción entrega <strong>11,4 gramos de proteína de colágeno</strong>, que es justo la cantidad que los estudios muestran como necesaria para ver cambios reales en pocas semanas.</p>
+    <p>Tiene sabor a berries, se mezcla fácil en agua y puedes tomarlo todos los días sin complicaciones. Con el tiempo, se convierte en una de las mejores cosas que puedes hacer <strong>por tu cuerpo desde adentro</strong>.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">¿Cómo funciona?</span>
+  <h2>¿Cómo le hace bien<br>a tu cuerpo?</h2>
+  <span class="divider"></span>
+  <div class="pillars">
+    <div class="pillar">
+      <span class="pillar-num">1</span>
+      <span class="pillar-icon">🧬</span>
+      <h3>COLÁGENO TIPO I</h3>
+      <span class="pillar-role">El "cemento" de tu piel</span>
+      <p>Desde los 25 años, tu cuerpo empieza a producir menos colágeno cada año. Eso es lo que causa las arrugas, la flacidez y que la piel pierda esa firmeza de cuando eras más joven.</p>
+      <p style="margin-top:12px;">El colágeno de RENÖVA+ viene procesado en trozos muy pequeños, lo que hace que tu cuerpo lo absorba mucho mejor que el colágeno común. El resultado: piel más firme, lisa y con mejor color.</p>
+      <span class="pill">Firmeza y elasticidad</span>
+    </div>
+    <div class="pillar">
+      <span class="pillar-num">2</span>
+      <span class="pillar-icon">🦴</span>
+      <h3>COLÁGENO TIPO II</h3>
+      <span class="pillar-role">Para tus articulaciones</span>
+      <p>Las rodillas, los hombros, los codos... todos tus huesos tienen cartílago, una "almohadilla" que los protege. Con los años, ese cartílago se va gastando y aparece el dolor al caminar o hacer ejercicio.</p>
+      <p style="margin-top:12px;">Este tipo de colágeno llega directo a las zonas articulares para ayudar a que ese cartílago se regenere, reducir la inflamación y lubricar mejor la articulación.</p>
+      <span class="pill">Movilidad sin dolor</span>
+    </div>
+    <div class="pillar">
+      <span class="pillar-num">3</span>
+      <span class="pillar-icon">💪</span>
+      <h3>COLÁGENO TIPO III</h3>
+      <span class="pillar-role">Para músculos y circulación</span>
+      <p>El colágeno tipo III está en tus músculos y en las paredes de tus venas y arterias. Cuando escasea, la recuperación después del ejercicio se hace más lenta y el cuerpo se ve menos tonificado.</p>
+      <p style="margin-top:12px;">RENÖVA+ incluye este tipo de colágeno para que tus músculos mantengan su forma y se recuperen más rápido después del esfuerzo.</p>
+      <span class="pill">Fuerza y recuperación</span>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Lo que tiene adentro</span>
+  <h2>Para qué sirve<br>cada ingrediente</h2>
+  <span class="divider"></span>
+  <div class="ingredient-grid">
+    <div class="ingredient-card">
+      <span class="ing-label">El gran aliado del colágeno</span>
+      <h3>Vitamina C</h3>
+      <p>Sin ella, <strong style="color:var(--text)">tu cuerpo no puede fabricar colágeno correctamente</strong>, aunque lo estés tomando. Es como intentar construir una casa sin cemento.</p>
+      <span class="benefit-tag">¿Por qué es tan importante?</span>
+      <p>Activa las sustancias dentro de tu cuerpo que "arman" y le dan forma al colágeno. Sin vitamina C, el colágeno que consumes no se aprovecha bien.</p>
+      <span class="benefit-tag">Protege tu piel del sol y la contaminación</span>
+      <p>Ayuda a neutralizar el daño que el sol, el smog y el estrés le hacen a tu piel todos los días. Resultado: piel más pareja, luminosa y con menos manchas.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Minerales esenciales</span>
+      <h3>Magnesio · Zinc</h3>
+      <p>Estos dos minerales son de los más importantes para que tu cuerpo funcione bien por dentro, y la mayoría de las personas <strong style="color:var(--text)">los consume en cantidades insuficientes</strong>.</p>
+      <span class="benefit-tag">Magnesio — relaja y repara</span>
+      <p>Reduce la inflamación del cuerpo, mejora la calidad del sueño y participa en la formación de proteínas estructurales como el colágeno.</p>
+      <span class="benefit-tag">Zinc — para piel, uñas y cabello</span>
+      <p>Es necesario para que las células encargadas de fabricar colágeno funcionen bien. Si te falta zinc, se nota: la piel se ve opaca, las uñas se quiebran y el cabello se adelgaza.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Hidratación desde adentro</span>
+      <h3>Ácido Hialurónico</h3>
+      <p>Tiene una capacidad increíble: <strong style="color:var(--text)">retiene agua en tu piel y articulaciones</strong>, manteniéndolas hidratadas y con volumen.</p>
+      <span class="benefit-tag">¿Qué hace en tu piel?</span>
+      <p>Viaja hasta las capas más profundas de la piel y la "rellena" de adentro, reduciendo las líneas finas y esa apariencia seca que da cuando la piel pierde agua.</p>
+      <span class="benefit-tag">¿Qué hace en tus articulaciones?</span>
+      <p>Lubrica el espacio entre los huesos para que no haya fricción al moverte. Especialmente útil para las rodillas y caderas.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Para cabello y uñas</span>
+      <h3>Vitamina E · Biotina</h3>
+      <p>Estas dos vitaminas trabajan principalmente en lo que ves: tu piel, tu cabello y tus uñas, dándoles <strong style="color:var(--text)">fuerza, brillo y resistencia</strong>.</p>
+      <span class="benefit-tag">Vitamina E — escudo protector</span>
+      <p>Protege las células de tu piel del daño diario causado por el sol, la contaminación y el estrés. Trabaja junto a la vitamina C para que la piel se mantenga sana y firme por más tiempo.</p>
+      <span class="benefit-tag">Biotina — para cabello y uñas</span>
+      <p>Con uso regular de 4 a 6 semanas, las uñas se rompen menos, el cabello se cae menos y recupera cuerpo y brillo.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">El secreto del vino tinto</span>
+      <h3>Resveratrol</h3>
+      <p>Es uno de los <strong style="color:var(--text)">antioxidantes más potentes que existen en la naturaleza</strong>, presente en la piel de la uva negra.</p>
+      <span class="benefit-tag">Antiedad desde adentro</span>
+      <p>Activa proteínas del cuerpo (llamadas sirtuinas) relacionadas con la longevidad celular. Es como encender el "modo reparación" de tus células, lo que se traduce en piel más luminosa y con menos signos de envejecimiento.</p>
+      <span class="benefit-tag">Potencia el colágeno</span>
+      <p>Al proteger las fibras de colágeno del daño oxidativo, ayuda a que el colágeno dure más y trabaje mejor. Multiplica el efecto de los demás ingredientes de RENÖVA+.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Resumen nutricional</span>
+      <h3>Lo que tiene cada porción</h3>
+      <span class="benefit-tag">Lo bueno que tiene</span>
+      <p>11,4g de proteína de colágeno · 0g de azúcar · Bajo en grasa · Sin gluten · Sin lactosa · Endulzado con stevia</p>
+      <span class="benefit-tag">Vitaminas y minerales clave</span>
+      <p>Vitamina C · Magnesio · Zinc · Complejo B · Vitaminas A, D, E y K</p>
+      <span class="benefit-tag">Calidad garantizada</span>
+      <p>Certificación de calidad alimentaria · Sin alérgenos comunes · 315g por envase · Sabor berries natural</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Resultados esperados</span>
+  <h2>Lo que RENÖVA+<br>hace por ti</h2>
+  <span class="divider"></span>
+  <div class="benefit-row">
+    <div class="benefit-box">
+      <span class="big-num">4 SEM</span>
+      <p><strong>Primeros Resultados en 4 Semanas</strong><br>Con 1 mes de uso diario ya empiezas a notar firmeza visible, piel más hidratada y textura notablemente más suave.</p>
+    </div>
+    <div class="benefit-box">
+      <span class="big-num">↑</span>
+      <p><strong>Piel · Cabello · Uñas</strong><br>Piel más firme y luminosa, cabello más fuerte y uñas que resisten el quiebre.</p>
+    </div>
+    <div class="benefit-box">
+      <span class="big-num">360°</span>
+      <p><strong>Acción Integral</strong><br>Actúa en piel, articulaciones, músculo, hueso y cabello simultáneamente.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Cómo tomarlo</span>
+  <h2>Cómo preparar<br>y tomar RENÖVA+</h2>
+  <span class="divider"></span>
+  <div class="mode-box">
+    <p><strong>Paso a paso para prepararlo</strong></p>
+    <p>Pon <strong>1 medida del producto (15 g)</strong> en un vaso con <strong>200–250 ml de agua fría o a temperatura ambiente</strong>. Revuelve por 20 a 30 segundos hasta que quede bien disuelto, sin grumos.</p>
+    <p style="margin-top:12px;"><strong>Nunca uses agua caliente o tibia.</strong> El calor destruye las vitaminas del producto y el colágeno pierde sus propiedades. Siempre agua fría o natural.</p>
+    <p style="margin-top:12px;"><strong>Tómatelo dentro de los 30 minutos siguientes a prepararlo.</strong> Algunas vitaminas se deterioran al estar expuestas al aire y la luz, así que no lo prepares con anticipación.</p>
+    <p style="margin-top:12px;">☀️ <strong>En la mañana, en ayunas:</strong> opción más recomendada para el colágeno. Con el estómago vacío, tu cuerpo lo absorbe sin competencia de otras proteínas, maximizando su aprovechamiento.</p>
+    <p style="margin-top:8px;">🌙 <strong>Antes de dormir:</strong> también es excelente, especialmente para los beneficios del magnesio. El magnesio favorece la relajación muscular y mejora la calidad del sueño, cuando el cuerpo repara tejidos y fabrica colágeno.</p>
+    <div class="warning">⚠️ <strong>Importante:</strong> Si estás tomando algún medicamento o tienes alguna enfermedad diagnosticada, consulta con tu médico antes de empezar a tomar este suplemento.</div>
+  </div>
+  <p style="font-size:14px;color:var(--muted);margin-top:8px;">💧 <strong style="color:var(--text)">Toma bastante agua durante el día:</strong> Al menos 2 litros. Esto ayuda a que el ácido hialurónico haga su trabajo de hidratación.</p>
+  <p style="font-size:14px;color:var(--muted);margin-top:12px;">🌿 <strong style="color:var(--text)">Usa protector solar:</strong> RENÖVA+ ayuda a generar más colágeno, pero el sol lo destruye. Con protector solar todos los días, los resultados se multiplican.</p>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Para sacarle el máximo</span>
+  <h2>Tips y<br>cosas a tener en cuenta</h2>
+  <span class="divider"></span>
+  <div class="tips-grid">
+    <div class="tip-card">
+      <span class="tip-icon">🌙</span>
+      <div>
+        <h3>Duerme bien</h3>
+        <p>Tu cuerpo fabrica y repara el colágeno principalmente <strong>mientras duermes</strong>. Si duermes menos de 7 horas, los beneficios del suplemento se reducen bastante. Dormir bien no es opcional, es parte del tratamiento.</p>
+      </div>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">🚭</span>
+      <div>
+        <h3>Evita el cigarro y el alcohol en exceso</h3>
+        <p>El cigarro daña activamente el colágeno que tu cuerpo tiene. El alcohol en exceso impide que tu cuerpo absorba bien el zinc y la vitamina C, <strong>reduciendo parcialmente los efectos del suplemento</strong>.</p>
+      </div>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">🏋️</span>
+      <div>
+        <h3>Haz ejercicio</h3>
+        <p>El ejercicio con resistencia estimula a tu cuerpo a producir más colágeno en músculos y articulaciones. Tomar RENÖVA+ <strong>unos 30 minutos antes de entrenar</strong> es ideal para que los nutrientes lleguen a donde más se necesitan.</p>
+      </div>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">🍬</span>
+      <div>
+        <h3>Reduce el azúcar</h3>
+        <p>Cuando comes mucho azúcar, esta se "pega" a las fibras de colágeno y las vuelve rígidas y débiles. <strong>Comer menos dulces y harinas refinadas</strong> potencia los resultados de RENÖVA+ de forma notable.</p>
+      </div>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">☀️</span>
+      <div>
+        <h3>Usa protector solar todos los días</h3>
+        <p>El sol es el principal enemigo del colágeno. La radiación UV lo destruye constantemente. Usar <strong>protector solar a diario, incluso en días nublados</strong>, protege el colágeno que RENÖVA+ ayuda a generar.</p>
+      </div>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">📅</span>
+      <div>
+        <h3>Sé constante — mínimo 8 semanas</h3>
+        <p>Los cambios en la piel y las articulaciones son lentos porque el colágeno tarda en formarse. Toma RENÖVA+ <strong>todos los días por al menos 8 a 12 semanas seguidas</strong>. La paciencia y la constancia son los ingredientes más importantes.</p>
+      </div>
+    </div>
+  </div>
+
+  <br>
+  <p class="section-label" style="margin-bottom:16px;">⚠️ Cosas importantes a considerar</p>
+  <div class="precaution-list">
+    <div class="precaution-item">
+      <span class="prec-dot"></span>
+      <p><strong>Embarazo y lactancia:</strong> Si estás embarazada o amamantando, habla primero con tu médico o matrona antes de tomar este suplemento.</p>
+    </div>
+    <div class="precaution-item">
+      <span class="prec-dot"></span>
+      <p><strong>Alergia a proteínas de origen animal:</strong> El colágeno viene de animales (generalmente vacuno). Si tienes alguna alergia a este tipo de proteínas, revisa bien la etiqueta del producto.</p>
+    </div>
+    <div class="precaution-item">
+      <span class="prec-dot"></span>
+      <p><strong>Si estás tomando antibióticos:</strong> El zinc puede interferir con algunos antibióticos. En ese caso, deja pasar al menos 2 horas entre el antibiótico y el suplemento.</p>
+    </div>
+    <div class="precaution-item">
+      <span class="prec-dot"></span>
+      <p><strong>Problemas de riñón:</strong> Si tienes alguna enfermedad renal, consulta con tu médico antes de tomar el suplemento, ya que las proteínas en dosis altas pueden requerir más trabajo del riñón.</p>
+    </div>
+    <div class="precaution-item">
+      <span class="prec-dot"></span>
+      <p><strong>No reemplaza la alimentación:</strong> RENÖVA+ es un complemento, no un sustituto. Comer bien sigue siendo la base. El suplemento potencia eso, pero no lo reemplaza.</p>
+    </div>
+  </div>
+</section>
+
+<div class="tagline reveal">
+  <p>RENÖVA+: porque envejecer<br>es inevitable,<br><span>pero cómo lo haces, no lo es.</span></p>
+</div>
+
+<!-- Sección de cambio de producto -->
+<div class="product-switch reveal">
+  <h2>Conoce también nuestros otros productos</h2>
+  <div class="switch-grid">
+    <div class="switch-card" data-switch="eboost">
+      <h3>E-BOOST</h3>
+      <p>Energía, concentración y recuperación total</p>
+    </div>
+    <div class="switch-card" data-switch="burn24">
+      <h3>24BURN</h3>
+      <p>Reduce y activa · Quemador metabólico</p>
+    </div>
+  </div>
+</div>
+
+</div><!-- /page-renova -->
+
+<!-- ====================================================
+     PÁGINA 3: 24BURN
+===================================================== -->
+<div id="page-burn24" class="product-page">
+
+<div class="hero">
+  <div class="hero-content">
+    <span class="hero-tag">🍵 Guía Completa de Ingredientes y Consumo</span>
+    <h1>24<span>BURN</span></h1>
+    <p class="hero-sub">
+      <strong>Reduce y Activa Todos los Días.</strong><br>
+      Todo lo que necesitas saber sobre los ingredientes de 24BURN, cómo actúan en tu cuerpo y cómo tomarlo correctamente para obtener los mejores resultados.
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="hero-stat-val">🍃</span>
+        <span class="hero-stat-label">Té Verde</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-val">⚡</span>
+        <span class="hero-stat-label">L-Carnitina</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-val">🌿</span>
+        <span class="hero-stat-label">Guaraná</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-val">🌱</span>
+        <span class="hero-stat-label">Ginseng</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="assets/burn24.png" alt="Envase de 24BURN" width="738" height="1600">
+  </div>
+  <div class="hero-scroll">Desplaza para descubrir</div>
+</div>
+
+<section class="reveal">
+  <span class="section-label">Ingredientes Activos Principales</span>
+  <h2>Los pilares de<br>24BURN</h2>
+  <span class="divider"></span>
+  <div class="pillars">
+    <div class="pillar">
+      <span class="pillar-num">1</span>
+      <span class="pillar-icon">🍃</span>
+      <h3>TÉ VERDE</h3>
+      <span class="pillar-role">Ciencia y Vitalidad en cada gota</span>
+      <p>El extracto de té verde es una fuente concentrada de catequinas, compuestos bioactivos que potencian el metabolismo, protegen el corazón y combaten el envejecimiento celular.</p>
+      <span class="pill">Termogénico + Antioxidante</span>
+    </div>
+    <div class="pillar">
+      <span class="pillar-num">2</span>
+      <span class="pillar-icon">⚡</span>
+      <h3>L-CARNITINA</h3>
+      <span class="pillar-role">Transporte de grasa a energía</span>
+      <p>La L-carnitina es un compuesto derivado de aminoácidos que cumple un rol esencial en el metabolismo energético. Sin suficiente L-carnitina, la grasa no puede utilizarse eficientemente como combustible.</p>
+      <span class="pill">Combustión de grasa</span>
+    </div>
+    <div class="pillar">
+      <span class="pillar-num">3</span>
+      <span class="pillar-icon">🌿</span>
+      <h3>GUARANÁ</h3>
+      <span class="pillar-role">Energía natural y sostenida</span>
+      <p>Conocido por ser una fuente natural de cafeína, además contiene antioxidantes y compuestos estimulantes suaves. La cafeína se libera lentamente gracias a los taninos, evitando picos bruscos de energía.</p>
+      <span class="pill">Energía prolongada</span>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Ingrediente #1</span>
+  <h2>Té Verde:<br>Ciencia y Vitalidad</h2>
+  <span class="divider"></span>
+  <div class="ingredient-grid">
+    <div class="ingredient-card">
+      <span class="ing-label">Efecto Termogénico</span>
+      <h3>Activación Metabólica</h3>
+      <p>Las catequinas actúan como "protectores metabólicos" al mantener activa por más tiempo la noradrenalina, el botón de arranque de tu cuerpo.</p>
+      <span class="benefit-tag">Modo Quema de Grasa</span>
+      <p>Junto a la cafeína natural, ordena al cuerpo usar las reservas de grasa como combustible principal.</p>
+      <span class="benefit-tag">Gasto Energético</span>
+      <p>Eleva la producción de calor corporal (termogénesis), aumentando el consumo de calorías incluso en reposo.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Función Cognitiva</span>
+      <h3>Energía y Enfoque Mental</h3>
+      <p>Al transformar la grasa en energía, el té verde evita la fatiga mental y mejora la concentración.</p>
+      <span class="benefit-tag">Análoga al celular</span>
+      <p>Es como mantener procesos activos en "segundo plano": tu cuerpo sigue trabajando y consumiendo energía de forma eficiente.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Sistema Cardiovascular</span>
+      <h3>Salud Cardiovascular</h3>
+      <p>El colesterol LDL actúa como un camión que transporta grasa. Si ese camión se oxida, deja residuos que tapan las arterias.</p>
+      <span class="benefit-tag">Protección</span>
+      <p>El té verde evita que el LDL se oxide y se pegue a las paredes de los vasos sanguíneos.</p>
+      <span class="benefit-tag">Circulación</span>
+      <p>Mejora la elasticidad de las arterias, permitiendo que la sangre fluya mejor y el corazón se esfuerce menos.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Protección Celular</span>
+      <h3>Antioxidante Potente</h3>
+      <p>Sus polifenoles actúan como un escudo que neutraliza los radicales libres, reduce la inflamación y preserva la integridad de tus células.</p>
+      <span class="benefit-tag">Vidrio protector</span>
+      <p>Es el "vidrio protector" que asegura que tu organismo dure más tiempo en buen estado.</p>
+      <div class="warning">⚠️ Este producto es un complemento nutricional y no sustituye tratamientos médicos.</div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Ingrediente #2</span>
+  <h2>L-Carnitina:<br>El Motor de la Grasa</h2>
+  <span class="divider"></span>
+  <div class="mode-box">
+    <p><strong>¿Cómo actúa?</strong></p>
+    <p>La L-carnitina ayuda a llevar la grasa al "motor" de las células para convertirla en energía, permitiendo que el cuerpo la use como combustible, especialmente cuando haces actividades del diario vivir.</p>
+    <p><strong>🚗 La analogía del combustible:</strong> Si la grasa es bencina almacenada, la L-carnitina es el vehículo que transporta el combustible hasta el motor. Sin ese transporte, la energía no se produce de forma eficiente.</p>
+  </div>
+  <div class="benefit-row">
+    <div class="benefit-box"><span class="big-num">✅</span><p>Usar la grasa como energía</p></div>
+    <div class="benefit-box"><span class="big-num">✅</span><p>Mejorar resistencia física</p></div>
+    <div class="benefit-box"><span class="big-num">✅</span><p>Disminuir fatiga</p></div>
+  </div>
+  <div class="benefit-row" style="margin-top:1px;">
+    <div class="benefit-box"><span class="big-num">✅</span><p>Apoyar recuperación muscular</p></div>
+    <div class="benefit-box"><span class="big-num">✅</span><p>Optimizar metabolismo energético</p></div>
+    <div class="benefit-box"><span class="big-num">✅</span><p>Reducción de grasa corporal</p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Ingrediente #3</span>
+  <h2>Guaraná:<br>Energía Natural</h2>
+  <span class="divider"></span>
+  <div class="ingredient-grid">
+    <div class="ingredient-card">
+      <span class="ing-label">Composición</span>
+      <h3>¿Qué contiene el Guaraná?</h3>
+      <p>• Cafeína natural (en mayor concentración que el café)<br>
+      • Taninos → liberación de cafeína más lenta y sostenida<br>
+      • Polifenoles → antioxidantes que protegen las células<br>
+      • Saponinas → compuestos vegetales con efecto estimulante leve</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Sistema Nervioso</span>
+      <h3>Estimulación del SNC</h3>
+      <p>La cafeína bloquea receptores de adenosina (sustancia que produce sueño).</p>
+      <span class="benefit-tag">Resultados</span>
+      <p>• Mayor estado de alerta<br>• Más concentración<br>• Menor sensación de cansancio</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Rendimiento Físico</span>
+      <h3>Energía Física Aumentada</h3>
+      <p>Estimula la liberación de adrenalina y noradrenalina:</p>
+      <span class="benefit-tag">Efectos</span>
+      <p>• Mejora disposición para la actividad física<br>• Reduce percepción de fatiga<br>• Aumenta resistencia</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Analogía energética</span>
+      <h3>Guaraná vs. Café</h3>
+      <p>Gracias a los taninos, la cafeína se libera lentamente, evita picos bruscos y disminuye el "bajón" posterior.</p>
+      <span class="benefit-tag">☕ vs. 🌿</span>
+      <p>Si el café es como encender una luz intensa de golpe 💡, el guaraná es como usar un regulador que mantiene la luz estable por más tiempo 🔆</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Ingrediente #4</span>
+  <h2>Kelp:<br>El Alga del Mar</h2>
+  <span class="divider"></span>
+  <div class="ingredient-grid">
+    <div class="ingredient-card">
+      <span class="ing-label">Minerales Esenciales</span>
+      <h3>Fuente Natural de Nutrientes</h3>
+      <p>Fuente natural de yodo, magnesio, calcio y potasio. Estos minerales ayudan a regular funciones metabólicas del cuerpo.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Fibra Soluble</span>
+      <h3>Sensación de Saciedad</h3>
+      <p>Contiene alginatos que absorben agua, forman gel espeso y retardan el vaciamiento gástrico.</p>
+      <span class="benefit-tag">Analogía</span>
+      <p>Es como tomar una esponja natural que se expande en el estómago, ayudándote a sentirte satisfecho por más tiempo.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Metabolismo</span>
+      <h3>Apoyo al Metabolismo</h3>
+      <p>Su contenido de yodo contribuye al funcionamiento de la tiroides, que regula la velocidad del metabolismo. Resultado: metabolismo más equilibrado.</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Digestión</span>
+      <h3>Salud Digestiva</h3>
+      <p>La fibra del kelp mejora el tránsito intestinal, favorece una microbiota saludable y ayuda a regular la absorción de nutrientes.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Ingrediente #5</span>
+  <h2>Panax Ginseng:<br>Adaptógeno Natural</h2>
+  <span class="divider"></span>
+  <div class="mode-box">
+    <p><strong>¿Qué significa que sea adaptógeno?</strong></p>
+    <p>Un adaptógeno actúa como un regulador del estrés: si el cuerpo está muy cansado → ayuda a recuperar energía; si hay sobrecarga mental → mejora concentración; si hay desgaste físico → favorece resistencia. No estimula de forma brusca; ayuda al cuerpo a responder mejor según lo que necesita.</p>
+    <p><strong>📱 Si el cuerpo fuera un celular:</strong> El ginseng ayuda a que la batería dure más, evita que se sobrecaliente y permite que funcione mejor cuando lo usas mucho.</p>
+  </div>
+  <div class="benefit-row">
+    <div class="benefit-box"><span class="big-num">🧠</span><p><strong>Energía mental</strong><br>Favorece la función cerebral, mejora concentración y memoria, disminuye la fatiga mental.</p></div>
+    <div class="benefit-box"><span class="big-num">🔋</span><p><strong>Energía sostenida</strong><br>Ayuda a optimizar la producción de energía celular. No produce "picos" bruscos como estimulantes fuertes.</p></div>
+    <div class="benefit-box"><span class="big-num">💪</span><p><strong>Resistencia física</strong><br>Ayuda al cuerpo a tolerar mejor el esfuerzo, disminuye percepción de cansancio y favorece recuperación.</p></div>
+  </div>
+  <div class="benefit-row" style="margin-top:1px;">
+    <div class="benefit-box"><span class="big-num">🛡️</span><p><strong>Control del estrés</strong><br>Ayuda a regular cortisol y mejora la capacidad de adaptación del organismo al estrés crónico.</p></div>
+    <div class="benefit-box"><span class="big-num">✅</span><p><strong>Combate el cansancio</strong><br>Reduce fatiga física y mental. Mantiene energía estable durante todo el día.</p></div>
+    <div class="benefit-box"><span class="big-num">✅</span><p><strong>Adaptación</strong><br>Mejor respuesta al estrés diario. Se adapta a lo que tu cuerpo necesita en cada momento.</p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Ingrediente #6</span>
+  <h2>Vitaminas B2 y B3:<br>Las Llaves de la Energía</h2>
+  <span class="divider"></span>
+  <div class="ingredient-grid">
+    <div class="ingredient-card">
+      <span class="ing-label">Conversión energética</span>
+      <h3>Vitamina B2 (Riboflavina)</h3>
+      <p>La riboflavina participa en los procesos que permiten transformar los alimentos en energía utilizable por el cuerpo. Actúa principalmente como coenzima metabólica.</p>
+      <span class="benefit-tag">Funciones específicas</span>
+      <p>• Contribuye a protección antioxidante celular<br>• Apoya salud de piel y mucosas<br>• Participa en metabolismo del hierro</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Metabolismo general</span>
+      <h3>Vitamina B3 (Niacina)</h3>
+      <p>La niacina es uno de los micronutrientes más versátiles del organismo. Sin estas vitaminas, el cuerpo no puede producir energía de forma eficiente.</p>
+      <span class="benefit-tag">Funciones específicas</span>
+      <p>• Participa en más de 400 reacciones metabólicas<br>• Apoya sistema nervioso<br>• Contribuye a la salud cardiovascular<br>• Favorece la circulación sanguínea</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Fatiga y rendimiento</span>
+      <h3>Reducción de Fatiga</h3>
+      <p>Al mejorar la producción energética:</p>
+      <span class="benefit-tag">Resultados</span>
+      <p>• Disminuye la sensación de cansancio<br>• Mejora el rendimiento físico<br>• Favorece la concentración y función cerebral</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Analogía</span>
+      <h3>Las Llaves del Motor</h3>
+      <p><em>"Las vitaminas B2 y B3 ayudan a convertir lo que comes en energía, permitiendo que tu cuerpo y tu cerebro funcionen mejor y se sientan menos cansados."</em></p>
+      <span class="benefit-tag">🚗 Analogía</span>
+      <p>Si los alimentos son combustible, estas vitaminas son las llaves que encienden el motor para producir energía. Sin ellas, el motor no funciona bien.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Ingrediente #7</span>
+  <h2>Vitamina A:<br>El Escudo Protector</h2>
+  <span class="divider"></span>
+  <div class="mode-box">
+    <p><strong>¿Qué hace la Vitamina A?</strong></p>
+    <p>Relacionada con la protección celular, el sistema inmune y la salud de tejidos. Se encuentra en alimentos de origen animal como retinol y en vegetales como carotenoides (provitamina A).</p>
+    <p><strong>🛡️ La Vitamina A es como:</strong> Un escudo protector que cuida las células y refuerza las defensas del cuerpo.</p>
+  </div>
+  <div class="benefit-row">
+    <div class="benefit-box"><span class="big-num">🛡️</span><p><strong>Acción antioxidante</strong><br>Células más protegidas y envejecimiento celular más lento.</p></div>
+    <div class="benefit-box"><span class="big-num">🧫</span><p><strong>Sistema inmune</strong><br>Contribuye a la producción y función de células defensivas. Mejora la respuesta frente a infecciones.</p></div>
+    <div class="benefit-box"><span class="big-num">🔄</span><p><strong>Regeneración celular</strong><br>Favorece la renovación de tejidos y apoya la salud de piel, mucosas y órganos internos.</p></div>
+  </div>
+  <div class="benefit-row" style="margin-top:1px;">
+    <div class="benefit-box"><span class="big-num">👁️</span><p><strong>Función visual</strong><br>Esencial para la visión normal. Participa en la adaptación a la oscuridad y contribuye a la salud de la retina.</p></div>
+    <div class="benefit-box"><span class="big-num">✅</span><p><strong>Piel y tejidos</strong><br>Mantiene piel y tejidos saludables y funcionales. Fortalece las barreras naturales del cuerpo.</p></div>
+    <div class="benefit-box"><span class="big-num">✅</span><p><strong>Defensas naturales</strong><br>Mantiene sanas las barreras naturales del cuerpo (piel y mucosas). Actúa fortaleciendo las defensas naturales.</p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Ingredientes de Soporte</span>
+  <h2>Otros ingredientes<br>y su función</h2>
+  <span class="divider"></span>
+  <div class="ingredient-grid">
+    <div class="ingredient-card">
+      <span class="ing-label">Fibra dietaria</span>
+      <h3>🌾 Polidextrosa</h3>
+      <p>Es una fibra soluble de bajo aporte calórico que favorece la salud digestiva.</p>
+      <span class="benefit-tag">Funciones</span>
+      <p>• Mejora el tránsito intestinal<br>• Favorece una microbiota saludable<br>• Retarda la digestión<br>• Prolonga la sensación de saciedad</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Vehículo estabilizador</span>
+      <h3>⚗️ Maltodextrina</h3>
+      <p>Carbohidrato de fácil disolución que se utiliza como vehículo para transportar y estabilizar los ingredientes activos. <strong style="color:var(--text)">No es un ingrediente activo;</strong> ayuda a que el producto funcione correctamente.</p>
+      <span class="benefit-tag">Funciones</span>
+      <p>• Permite que el polvo se mezcle mejor<br>• Facilita la dosificación uniforme<br>• Aporta estabilidad a la fórmula</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Acidulantes naturales</span>
+      <h3>🍋 Ácido Cítrico y Málico</h3>
+      <p>Son ácidos orgánicos presentes naturalmente en frutas que dan el sabor agradable y ayudan a que el producto se mezcle bien.</p>
+      <span class="benefit-tag">Funciones</span>
+      <p>• Mejoran el sabor<br>• Favorecen la disolución en agua<br>• Pueden facilitar la absorción de algunos nutrientes</p>
+    </div>
+    <div class="ingredient-card">
+      <span class="ing-label">Edulcorante + Anticohesivo</span>
+      <h3>🍬 Sucralosa & 🧪 Dióxido de Silicio</h3>
+      <p><strong style="color:var(--text)">Sucralosa:</strong> Endulzante no calórico. No eleva la glucosa en sangre y no contribuye a caries dentales.</p>
+      <span class="benefit-tag">Dióxido de Silicio</span>
+      <p>Compuesto mineral utilizado como antiaglomerante. Evita acumulación de humedad, previene grumos y mantiene el polvo suelto y estable.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Guía de Uso</span>
+  <h2>Cómo consumir<br>24 Burn de FWP</h2>
+  <span class="divider"></span>
+  <div class="mode-box">
+    <p><strong>💧 Forma general de consumo</strong></p>
+    <p>Agregar 1 scoop a ras (15 g) en un vaso o botella. Mezclar con 200–250 ml de agua fría o a temperatura ambiente. Revolver hasta disolver completamente.</p>
+    <p><strong>🌅 En la mañana:</strong> Ayuda a activar el metabolismo durante el día.</p>
+    <p><strong>🏃 30 minutos antes de actividad física:</strong> Favorece el uso de grasa como energía.</p>
+    <p><strong>🍽️ 30 minutos después del almuerzo:</strong> Ayuda a generar saciedad y disminuir antojos de la tarde.</p>
+    <div class="warning">🌙 <strong>Evitar consumir de noche:</strong> Puede afectar el sueño por sus estimulantes naturales.</div>
+  </div>
+  <div class="mode-box">
+    <p><strong>🍎 Importante sobre la alimentación</strong></p>
+    <p>❌ No dejes de comer aunque disminuya el apetito.</p>
+    <p>🔥 El producto ayuda a usar la grasa como energía, pero el cuerpo necesita nutrientes para funcionar correctamente.</p>
+    <p>🥗 Saltarse comidas puede generar fatiga, bajo rendimiento y malestar general.</p>
+    <p style="margin-top:12px;">Úsalo como complemento, no como reemplazo de comidas.</p>
+    <p style="margin-top:12px;"><strong>💧 Hidratación:</strong> Beber suficiente agua durante el día ayuda a mejorar el efecto de la fibra, evitar deshidratación y favorecer el metabolismo de grasas. <strong>Recomendación: al menos 5 vasos de agua al día.</strong></p>
+  </div>
+</section>
+
+<section class="reveal">
+  <span class="section-label">Información Importante</span>
+  <h2>Precauciones y<br>efectos a conocer</h2>
+  <span class="divider"></span>
+  <div class="tips-grid">
+    <div class="tip-card">
+      <span class="tip-icon">⚠️</span>
+      <div>
+        <h3>Posibles molestias iniciales</h3>
+        <p>Si la persona no come o bebe poca agua, podría presentar: dolor de cabeza por falta de hidratación y energía, sensación de debilidad o cansancio, heces más blandas (por efecto de la fibra).</p>
+      </div>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">🔄</span>
+      <div>
+        <h3>Adaptación inicial</h3>
+        <p>Durante los primeros días: algunas personas son más sensibles a la fibra, puede haber mayor frecuencia de deposiciones, puede aumentar la frecuencia de orinar. Estos efectos suelen ser leves y temporales.</p>
+      </div>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">🍽️</span>
+      <div>
+        <h3>¿Tomarlo con o sin comida?</h3>
+        <p>Depende de la tolerancia de cada persona: con estómago vacío → efecto más rápido; después de comer → absorción más suave para personas sensibles. Si produce malestar gástrico, preferir después de alimentos.</p>
+      </div>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">🚫</span>
+      <div>
+        <h3>Contraindicaciones</h3>
+        <p>No consumir en caso de: embarazo o lactancia, sensibilidad a la cafeína, problemas cardíacos no controlados, hipertensión no tratada. Consultar a un profesional de salud si existen enfermedades crónicas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="tagline reveal">
+  <p>24BURN: todos los ingredientes trabajando<br>en sinergia para que tu cuerpo<br><span>queme más y rinda mejor todos los días.</span></p>
+</div>
+
+<!-- Sección de cambio de producto -->
+<div class="product-switch reveal">
+  <h2>Conoce también nuestros otros productos</h2>
+  <div class="switch-grid">
+    <div class="switch-card" data-switch="eboost">
+      <h3>E-BOOST</h3>
+      <p>Energía, concentración y recuperación total</p>
+    </div>
+    <div class="switch-card" data-switch="renova">
+      <h3>RENÖVA+</h3>
+      <p>Dosis diaria de juventud · Colágeno + Vitaminas</p>
+    </div>
+  </div>
+</div>
+
+</div><!-- /page-burn24 -->
+
+</main>
+
+<footer id="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="16" fill="#482253"/>
+        <path d="M18 19h6.6l7.4 21.2L39.4 19H46L34.9 47h-6L18 19Z" fill="#FBF8F4"/>
+        <circle cx="32" cy="52" r="2.6" fill="#2E7A4B"/>
+        <circle cx="43" cy="52" r="2.6" fill="#DF7420"/>
+      </svg>
+      <span class="brand-type">
+        <span class="brand-name">Vitalia</span>
+        <span class="brand-tag">Salud · Suplementos FWP</span>
+      </span>
+    </div>
+    <p class="footer-note">Guías de producto con información clara sobre ingredientes, beneficios y modo de uso. Los suplementos alimentarios no reemplazan una dieta equilibrada ni un tratamiento médico.</p>
+    <nav class="footer-links" aria-label="Productos">
+      <a href="#eboost">E-BOOST</a>
+      <a href="#renova">RENÖVA+</a>
+      <a href="#burn24">24BURN</a>
+      <a href="#">Inicio</a>
+    </nav>
+  </div>
+  <div class="footer-legal">© 2026 Vitalia Salud · Suplementos FWP</div>
+</footer>
+
+<script>
+/* =========================================================
+   Navegación, títulos y animaciones
+   La navegación funciona por hash (#eboost, #renova, #burn24):
+   los enlaces son reales, así que se pueden compartir y el botón
+   "atrás" del navegador hace lo esperado.
+   ========================================================= */
+(function () {
+  'use strict';
+
+  var PRODUCTS = ['eboost', 'renova', 'burn24'];
+
+  var META = {
+    home: {
+      title: 'Vitalia Salud · Guías de Productos FWP',
+      description: 'Guías completas de los suplementos FWP: E-BOOST, RENÖVA+ y 24BURN. Ingredientes, beneficios, modo de uso y precauciones explicados de forma simple.'
+    },
+    eboost: {
+      title: 'E-BOOST · Energía, concentración y recuperación | Vitalia Salud',
+      description: 'Guía completa de E-BOOST: leucina, isoleucina y valina, yerba mate, fibra de bambú y complejo B. Cómo tomar el suplemento y qué esperar.'
+    },
+    renova: {
+      title: 'RENÖVA+ · Colágeno, piel y articulaciones | Vitalia Salud',
+      description: 'Guía completa de RENÖVA+: colágeno tipos I, II y III, vitamina C, ácido hialurónico, magnesio y zinc. Preparación, resultados y precauciones.'
+    },
+    burn24: {
+      title: '24BURN · Metabolismo y energía diaria | Vitalia Salud',
+      description: 'Guía completa de 24BURN: té verde, L-carnitina, guaraná, kelp, ginseng y vitaminas B2, B3 y A. Cómo consumirlo y qué tener en cuenta.'
+    }
+  };
+
+  var homePage = document.getElementById('page-home');
+  var pages = {};
+  PRODUCTS.forEach(function (id) {
+    pages[id] = document.getElementById('page-' + id);
+  });
+
+  var navTabs = Array.prototype.slice.call(document.querySelectorAll('.nav-tab'));
+  var ox = null;
+
+  function describe(name, content) {
+    var tag = document.querySelector('meta[name="' + name + '"], meta[property="' + name + '"]');
+    if (tag) { tag.setAttribute('content', content); }
+  }
+
+  function setActive(product) {
+    var isHome = !product;
+
+    homePage.classList.toggle('active', isHome);
+    PRODUCTS.forEach(function (id) {
+      pages[id].classList.toggle('active', id === product);
+    });
+
+    navTabs.forEach(function (tab) {
+      var on = tab.getAttribute('data-product') === product;
+      tab.classList.toggle('active', on);
+      if (on) {
+        tab.setAttribute('aria-current', 'page');
+      } else {
+        tab.removeAttribute('aria-current');
+      }
+    });
+
+    var meta = META[product || 'home'];
+    document.title = meta.title;
+    describe('description', meta.description);
+    describe('og:title', meta.title);
+    describe('og:description', meta.description);
+    describe('og:url', product ? location.href.split('#')[0] + '#' + product : location.href.split('#')[0]);
+
+    revealFor(product);
+  }
+
+  function revealFor(product) {
+    if (ox) { ox.disconnect(); ox = null; }
+
+    var root = product ? pages[product] : homePage;
+    var targets = root.querySelectorAll('.reveal');
+
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced || !('IntersectionObserver' in window)) {
+      targets.forEach(function (el) { el.classList.add('visible'); });
+      return;
+    }
+
+    ox = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          ox.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+    targets.forEach(function (el) {
+      el.classList.remove('visible');
+      ox.observe(el);
+    });
+  }
+
+  function current() {
+    var hash = (location.hash || '').replace(/^#\/?/, '');
+    return PRODUCTS.indexOf(hash) !== -1 ? hash : null;
+  }
+
+  function goTo(product) {
+    if (product) {
+      location.hash = product;
+    } else if (location.hash) {
+      location.hash = '';
+    } else {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+  }
+
+  function render() {
+    var product = current();
+    setActive(product);
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }
+
+  /* Las tarjetas de cambio de producto son divs: se activan con teclado. */
+  Array.prototype.forEach.call(document.querySelectorAll('.switch-card[data-switch]'), function (card) {
+    card.setAttribute('role', 'link');
+    card.setAttribute('tabindex', '0');
+    var label = card.querySelector('h5');
+    if (label) { card.setAttribute('aria-label', 'Ver ' + label.textContent); }
+    card.addEventListener('click', function () { goTo(card.getAttribute('data-switch')); });
+    card.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        goTo(card.getAttribute('data-switch'));
+      }
+    });
+  });
+
+  /* Los enlaces internos actualizan el hash y "hashchange" hace el resto. */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-target], [data-product]'), function (el) {
+    el.addEventListener('click', function (event) {
+      if (el.getAttribute('href')) { return; } /* los <a> ya navegan solos */
+      var product = el.getAttribute('data-target') || el.getAttribute('data-product');
+      if (!product) { return; }
+      event.preventDefault();
+      goTo(product);
+    });
+  });
+
+  /* Marca: volver al inicio */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-home]'), function (el) {
+    el.addEventListener('click', function (event) {
+      event.preventDefault();
+      goTo(null);
+    });
+  });
+
+  window.addEventListener('hashchange', render);
+
+  /* Arranque: respeta la URL si ya trae un producto. */
+  if (current()) {
+    setActive(current());
+  } else {
+    setActive(null);
+  }
+})();
+</script>
+</body>
+</html>
